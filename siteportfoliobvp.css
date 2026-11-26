@@ -696,6 +696,13 @@ width: 100%;
     margin: auto;
 }
 
+.projeto-apresentacao > a > img {
+    width: 80%;
+    height: auto;
+    margin: auto;
+    padding: 0px;
+}
+
 .projeto-apresentacao > video {
     margin: auto;
     height: 100vh;
