@@ -710,12 +710,13 @@ width: 100%;
 }
 .titulo-do-projeto {
     margin: auto;
+    padding: 30px 0px 0px 0px;
     text-align: center;
     text-transform: uppercase;
 }
 .descricao-do-projeto {
     margin: auto;
-    padding: 40px;
+    padding: 30px;
     font-size: 18px;
     max-width: 1350px;
 }
@@ -725,10 +726,11 @@ width: 100%;
     width: 100%;
 }
 
+
+
 .voltar {
     font-size: 16px;
-    margin: 20px;
-    float: left;
+    margin: 40px 0px 0px 0px;
 }
 
 

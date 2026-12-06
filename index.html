@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio BVP</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <link rel="stylesheet" href="siteportfoliobvp.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -185,7 +186,7 @@
     <button class="filtro-principal normalbutton" data-categoria="fotografia">Fotografia</button>
     <button class="filtro-principal normalbutton" data-categoria="institucional">Institucional</button>
     <button class="filtro-principal normalbutton" data-categoria="produtos">Produtos</button>
-    <button class="filtro-principal normalbutton" data-categoria="ia">IA</button>
+    <button class="filtro-principal normalbutton" data-categoria="inteligencia-artificial">IA</button>
             </div>
 <div class="abrir-filtros-div">
     <button id="abrir-filtros">Mais filtros</button>
@@ -209,8 +210,6 @@
     <button class="filtro-extra" data-grupo="area" data-valor="saude">Saúde</button>
     <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="area" data-valor="varejo">Varejo</button>
-    <p class="filtro-extra">|</p>
-    <button class="filtro-extra" data-grupo="area" data-valor="outrasareas">Outras</button>
     </div>
 
 
@@ -227,11 +226,11 @@
     <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="marca" data-valor="masp">MASP</button>
     <p class="filtro-extra">|</p>
+    <button class="filtro-extra" data-grupo="marca" data-valor="nestle">Nestlé</button>
+    <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="marca" data-valor="unicharm">Unicharm</button>
     <p class="filtro-extra">|</p>
-    <button class="filtro-extra" data-grupo="marca" data-valor="usp">USP</button>
-    <p class="filtro-extra">|</p>
-    <button class="filtro-extra" data-grupo="marca" data-valor="outrasmarcas">Outras</button>   
+    <button class="filtro-extra" data-grupo="marca" data-valor="usp">USP</button>   
     </div>
    
     
@@ -268,6 +267,8 @@
     
     <div class="filtro-extra-div">
     <h4>Evento</h4>
+    <button class="filtro-extra" data-grupo="evento" data-valor="campanha">Campanha Promocional</button>
+    <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="evento" data-valor="dia-das-maes">Dia das Mães</button>
     <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="evento" data-valor="dia-dos-pais">Dia dos Pais</button>
@@ -277,16 +278,38 @@
     <button class="filtro-extra" data-grupo="evento" data-valor="jogos-universitarios">Jogos Universitários</button>
     <p class="filtro-extra">|</p>
     <button class="filtro-extra" data-grupo="evento" data-valor="natal">Natal</button>
-    <p class="filtro-extra">|</p>
-    <button class="filtro-extra" data-grupo="evento" data-valor="campanha">Campanha</button>
-    <p class="filtro-extra">|</p>
-    <button class="filtro-extra" data-grupo="evento" data-valor="outrostrabalhos">Outros</button>
     </div>
     
 
 </div>
 
 <div class="grade-projetos">
+
+    <div class="projeto"
+         data-categoria="motion inteligencia-artificial"
+         data-area="saude"
+         data-marca="nestle"
+         data-ano="2026"
+         data-trabalho="efetivo"
+         data-evento="outros">
+         <a href="projeto-2026-nestle-manifesto-resource.html">
+            <img src="assets/apresentacoes/2026-nestle-manifesto-resource/2026-nestle-manifesto-resource capa.webp">
+        <p>Nestlé - Manifesto Resource</p>
+         </a>
+    </div>
+
+    <div class="projeto"
+         data-categoria="design-grafico"
+         data-area="financeira"
+         data-marca="itau"
+         data-ano="2026"
+         data-trabalho="efetivo"
+         data-evento="campanha">
+         <a href="projeto-2026-itau.html">
+            <img src="assets/apresentacoes/2026-Itau/2026-itau-capa.webp">
+        <p>Itaú - Layout de Apresentação</p>
+         </a>
+    </div>
 
     <div class="projeto"
          data-categoria="motion redes-sociais design-grafico"
@@ -325,14 +348,14 @@
          </a>
     </div>
     <div class="projeto"
-         data-categoria="motion redes-sociais design-grafico"
-         data-area="luxo"
-         data-marca="iguatemi"
+         data-categoria="fotografia"
+         data-area=""
+         data-marca=""
          data-ano="2025"
-         data-trabalho="freelancer"
-         data-evento="dia-das-maes">
-         <a href="projeto01.html">
-            <img src="assets/apresentacoes/Pintura de Tacas capa.png">
+         data-trabalho=""
+         data-evento="outros">
+         <a href="projeto-2025-urban-meets-organic.html">
+            <img src="assets/apresentacoes/2025-urban-meets-organic/2025-urban-meets-organic-capa.webp">
         <p>Urban meets organic</p>
          </a>
     </div>
@@ -427,7 +450,7 @@
          data-ano="2023"
          data-trabalho="efetivo"
          data-evento="dia-das-criancas">
-         <a href="projeto-cacadoresbolinhas.html">
+         <a href="projeto-2023-cacadoresbolinhas.html">
             <img src="assets/apresentacoes/2023-cacadoresdebolinhas/cacadorescapa.webp">
         <p>Caçadores de Bolinhas</p>
          </a>
@@ -439,7 +462,7 @@
          data-ano="2023"
          data-trabalho="efetivo"
          data-evento="natal">
-         <a href="projetonatalredessociais.html">
+         <a href="projeto-natalredessociais.html">
             <img src="assets/apresentacoes/2023-natal-redes-sociais/natalredescapa.png">
         <p>Natal | Social Media</p>
          </a>
@@ -505,14 +528,14 @@
          </a>
     </div>
     <div class="projeto"
-         data-categoria="motion redes-sociais design-grafico"
-         data-area="luxo"
-         data-marca="iguatemi"
-         data-ano="2025"
-         data-trabalho="freelancer"
-         data-evento="dia-das-maes">
-         <a href="projeto01.html">
-            <img src="assets/apresentacoes/Pintura de Tacas capa.png">
+         data-categoria="redacao planejamento"
+         data-area="varejo"
+         data-marca="shopping-d"
+         data-ano="2023"
+         data-trabalho="efetivo"
+         data-evento="campanha">
+         <a href="projeto-explosao-premios.html">
+            <img src="assets/apresentacoes/2023-explosao-premios/2023-explosao-premios-capa.png">
         <p>Explosão de Prêmios</p>
          </a>
     </div>
@@ -565,14 +588,14 @@
          </a>
     </div>
     <div class="projeto"
-         data-categoria="motion redes-sociais design-grafico"
-         data-area="luxo"
-         data-marca="iguatemi"
-         data-ano="2025"
+         data-categoria="motion ux-design design-grafico"
+         data-area="academica"
+         data-marca="usp"
+         data-ano="2023"
          data-trabalho="freelancer"
-         data-evento="dia-das-maes">
-         <a href="projeto01.html">
-            <img src="assets/apresentacoes/Pintura de Tacas capa.png">
+         data-evento="">
+         <a href="projeto-2023-lacis.html">
+            <img src="assets/apresentacoes/2023-lacis/la2023-cis-capa.png">
         <p>Lacis</p>
          </a>
     </div>
